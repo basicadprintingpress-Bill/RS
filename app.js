@@ -1,13 +1,24 @@
         // ─── FIREBASE CONFIG ───────────────────────────────────────────
         // 🔥 Replace with YOUR Firebase config from the Firebase Console
         const firebaseConfig = {
-            apiKey: "YOUR_API_KEY",
-            authDomain: "YOUR_PROJECT.firebaseapp.com",
-            databaseURL: "https://YOUR_PROJECT-default-rtdb.firebaseio.com",
-            projectId: "YOUR_PROJECT",
+          require 'sinatra'
+require 'rest-client'
+require 'json'
+
+CLIENT_ID = ENV['Ov23liAnnH13ZAKMS5nP']
+CLIENT_SECRET = ENV['4dce96b704a061c6ef6bee46a8e2def89965138d']
+
+get '/' do
+  erb :index, :locals => {:client_id =>Ov23liAnnH13ZAKMS5nP}
+end
+                
+            apiKey: "4dce96b704a061c6ef6bee46a8e2def89965138d",
+            authDomain: "https://basicadprintingpress-bill.github.io/RS/",
+            databaseURL: "https://github.com/login/oauth/access_token",
+            projectId: "Ov23liAnnH13ZAKMS5nP",
             storageBucket: "YOUR_PROJECT.appspot.com",
             messagingSenderId: "YOUR_SENDER_ID",
-            appId: "YOUR_APP_ID"
+            appId: "Ov23liAnnH13ZAKMS5nP"
         };
 
         // Initialize Firebase
